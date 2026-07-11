@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Real meet data -- never commit actual results files. These contain real
+# swimmers' names and birthdates. Only tests/fixtures/sample_meet.hy3
+# (fully synthetic) should ever be tracked.
+*.hy3
+*.sd3
+*.log
+!tests/fixtures/sample_meet.hy3
+
+# Generated reports (regenerate from source data, don't commit output)
+*_Results.pdf
+
+# OS cruft
+.DS_Store

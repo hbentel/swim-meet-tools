@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swim-meet-tools"
+version = "0.1.0"
+description = "Convert Hy-Tek .hy3 meet results to SD3 for TeamUnify, and generate a printable results PDF, with optional time-standards classification."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "swim-meet-tools contributors" }]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "hytek_parser",
+    "sdif",
+    "reportlab",
+    "attrs>=23.1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+hy3-to-sd3 = "swim_meet_tools.hy3_to_sd3:main"
+make-meet-report = "swim_meet_tools.make_meet_report:main"
+
+[project.urls]
+Homepage = "https://github.com/YOUR-GITHUB-USERNAME/swim-meet-tools"
+
+[tool.setuptools.packages.find]
+where = ["src"]

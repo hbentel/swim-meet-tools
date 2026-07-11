@@ -1,0 +1,39 @@
+A1  Results From MM to TM    Hy-Tek, Ltd    SwimTopia     07082026 8:45 AM ExampleAquaticsLeague                                  
+B1Example Aquatics @ Sample Swim Club          Sample Swim Club Pool                        0708202607082026        0             
+B2                                                                                              09Y                               
+C1AAA  Example Aquatics              Example Aqua    XX                                                                           
+C2                              100 Pool Way                  Sampleton                     CA94000                               
+D1F1    Host                Ava                 Ava                 Q07152016AVAQHO     071520169               USA         N     
+E1 1    HostFFU25    A9  10     0     10  20.00   Y20.00   Y                                                                      
+E2F19.55   Y        1  3  1  1                                                         07082026                                   
+E1 1    HostFFU25    D9  10     0     11  30.00   Y30.00   Y                                                                      
+E2F28.10   Y        1  4  2  2                                                         07082026                                   
+D1M2    Host                Ben                 Ben                  08202015BEN*HO     0820201510              USA         N     
+E1 2    HostBMU25    A9  10     0     12  22.00   Y22.00   Y                                                                      
+E2F0.00    YQ       1  2  0  0                                                         07082026                                   
+D1M3    Host                Cam                 Cam                  01012016CAM*HO     010120169               USA         N     
+E1 3    HostCMU25    A9  10     0     12  0.00    Y0.00    Y                                                                      
+E2F0.00    YR       1  5  0  0                                                         07082026                                   
+D1F4    Rally               Uno                 Uno                  01012017UNOFRA     070120179               USA         N     
+D1F5    Rally               Duo                 Duo                  02022017DUOFRA     020220179               USA         N     
+D1F6    Rally               Trio                Trio                 03032017TRIFRA     030320179               USA         N     
+D1F7    Rally               Quad                Quad                 04042017QUAFRA     040420179               USA         N     
+F1AAA  A     FU100   A9  10     0     20  90.00   Y90.00   Y                                                                      
+F2F88.40   Y        1  1  1  1                                                                        07082026                    
+F3 4          1 5          2 6          3 7          4                                                                            
+C1BBB  Sample Swim Club              Sample Swim     XX                                                                           
+C2                              200 Lane Ln                   Otherville                    CA94001                               
+D1F101  Vissy               Tori                Tori                M05052016TORMVI     050520169               USA         N     
+E1 101  VissyFU25    A9  10     0     10  21.00   Y21.00   Y                                                                      
+E2F20.75   Y        1  5  2  3                                                         07082026                                   
+D1M102  Vissy               Sam                 Sam                  06062015SAM*VI     0606201510              USA         N     
+E1 102  VissyMU25    A9  10     0     12  21.50   Y21.50   Y                                                                      
+E2F20.95   Y        1  6  1  1                                                         07082026                                   
+D1F103  Away                One                 One                  01012017ONEFAW     070120179               USA         N     
+D1F104  Away                Two                 Two                  02022017TWOFAW     020220179               USA         N     
+D1F105  Away                Tre                 Tre                  03032017TREFAW     030320179               USA         N     
+D1F106  Away                Fore                Fore                 04042017FORFAW     040420179               USA         N     
+F1BBB  A     FU100   A9  10     0     20  95.00   Y95.00   Y                                                                      
+F2F91.20   Y        1  2  2  2                                                                        07082026                    
+F3 103        1 104        2 105        3 106        4                                                                            
+Z0
