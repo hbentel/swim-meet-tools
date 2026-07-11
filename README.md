@@ -10,7 +10,7 @@ Built out of a real dual-meet results wrangling session — see "Why this exists
 ## Install
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/swim-meet-tools.git
+git clone https://github.com/hbentel/swim-meet-tools.git
 cd swim-meet-tools
 python3 -m venv venv
 source venv/bin/activate      # Windows: venv\Scripts\activate

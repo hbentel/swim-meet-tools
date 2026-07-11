@@ -31,7 +31,7 @@ hy3-to-sd3 = "swim_meet_tools.hy3_to_sd3:main"
 make-meet-report = "swim_meet_tools.make_meet_report:main"
 
 [project.urls]
-Homepage = "https://github.com/YOUR-GITHUB-USERNAME/swim-meet-tools"
+Homepage = "https://github.com/hbentel/swim-meet-tools"
 
 [tool.setuptools.packages.find]
 where = ["src"]
